@@ -1,6 +1,6 @@
 {
   "name": "works.catsoft.visualscript-audio-unity",
-  "version": "1.1.2",
+  "version": "1.2.3",
   "displayName": "Visual Script - Audio Unity",
   "description": "Makes hand-placed Audio Sources follow the volume channels of Visual Script",
   "documentationUrl": "https://docs.visualscript.dev/audio-unity",
